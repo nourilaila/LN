@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base styles */
+html {
+  @apply bg-sand-50 text-ink-900;
+}
+
+body {
+  font-family: theme('fontFamily.body');
+  line-height: 1.6;
+}
+
+a {
+  @apply text-olive-900 underline underline-offset-2 hover:no-underline;
+}
+
+/* Focus styles for accessibility */
+*:focus-visible {
+  outline: 2px solid theme('colors.olive.600');
+  outline-offset: 2px;
+}

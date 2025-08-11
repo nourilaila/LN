@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "title": "Laila Nouri – Designer d’intérieur",
+    "description": "Portfolio de Laila Nouri, designer d’intérieur travaillant entre le Maroc et l’Europe."
+  },
+  "home": {
+    "hero": {
+      "title": "Je suis Laila Nouri",
+      "subtitle": "Designer d’intérieur",
+      "positioning": "Je crée des espaces empreints d’âme en mariant la chaleur marocaine et le minimalisme moderne."
+    },
+    "selectedWorks": "Projets sélectionnés",
+    "approach": {
+      "title": "Démarche",
+      "pillars": {
+        "craft": {
+          "title": "Artisanat",
+          "description": "Ancré dans des techniques artisanales traditionnelles pour honorer les savoir‑faire ancestraux."
+        },
+        "climate": {
+          "title": "Climat",
+          "description": "Des matériaux naturels et des tons terreux en harmonie avec l’environnement."
+        },
+        "culture": {
+          "title": "Culture",
+          "description": "Insuffler des récits du Maroc et de l’Europe dans chaque projet."
+        }
+      }
+    },
+    "callout": "Basée à Madrid · je travaille au Maroc et en Europe",
+    "newsletter": {
+      "title": "Newsletter",
+      "placeholder": "Votre adresse e‑mail",
+      "cta": "S’abonner"
+    }
+  },
+  "projects": {
+    "filter": {
+      "all": "Tous",
+      "residential": "Résidentiel",
+      "hospitality": "Hôtellerie",
+      "retail": "Commerce"
+    },
+    "sample": {
+      "title": "Renouveau du riad",
+      "location": "Marrakech",
+      "year": "2024",
+      "role": "Designer principale",
+      "scope": "Transformation complète d’un riad historique en maison d’hôtes.",
+      "constraints": "Préserver le patrimoine et intégrer des matériaux durables.",
+      "outcome": "Un sanctuaire serein où l’art du zellige rencontre le confort moderne.",
+      "pullQuote": "Chaque carreau et chaque arche murmurent des histoires d’hier et d’aujourd’hui.",
+      "spec": {
+        "dimensions": "350 m²",
+        "suppliers": "Artisans locaux, ateliers de zellige",
+        "finishes": "Terre cuite, laiton, bois d’olivier"
+      }
+    }
+  },
+  "about": {
+    "title": "À propos",
+    "shortBio": "J’ai grandi entre la brise marine d’El Jadida et les rues animées de Casablanca. Dès mon plus jeune âge, j’aimais aménager les espaces, inspirée par la maison traditionnelle de ma grand‑mère avec ses arches ornées et ses carreaux colorés. Après des études d’architecture à Madrid, je me suis consacrée au design d’intérieur, créant des espaces ancrés dans l’artisanat et ouverts sur la modernité. Basée à Madrid, je travaille au Maroc et en Europe, nourrie d’un riche héritage et d’un dialogue interculturel.",
+    "statement": "Ma pratique se situe à l’intersection de l’artisanat, du climat et de la culture. Je collabore avec des artisans pour honorer des techniques ancestrales, je choisis des matériaux respectueux de l’environnement et j’insuffle des récits qui résonnent avec l’identité des clients. Chaque projet est un dialogue entre mémoire et modernité.",
+    "cv": {
+      "education": [
+        {
+          "date": "2019",
+          "title": "M.Arch, Université Polytechnique de Madrid",
+          "description": "Master en architecture axé sur le design durable"
+        }
+      ],
+      "experience": [
+        {
+          "date": "2020",
+          "title": "Designer junior chez Atelier López",
+          "description": "Participation à des projets hôteliers en Andalousie"
+        },
+        {
+          "date": "2022",
+          "title": "Création de ma pratique indépendante à Madrid",
+          "description": "Projets au Maroc et en Europe"
+        }
+      ],
+      "talks": [
+        {
+          "date": "2024",
+          "title": "Intervenante au symposium Casa de Marruecos",
+          "description": "Présentation sur la continuité culturelle dans les intérieurs modernes"
+        }
+      ],
+      "awards": [
+        {
+          "date": "2023",
+          "title": "Prix de la jeune designer, Interiorismo Awards",
+          "description": "Récompensée pour l’utilisation innovante de matériaux traditionnels"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "form": {
+      "name": "Nom",
+      "email": "E‑mail",
+      "projectType": "Type de projet",
+      "budget": "Budget",
+      "city": "Ville",
+      "timeline": "Échéance",
+      "message": "Parlez‑moi de votre projet",
+      "submit": "Envoyer"
+    }
+  }
+}

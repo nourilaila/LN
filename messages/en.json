@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "title": "Laila Nouri – Interior Designer",
+    "description": "Portfolio of Laila Nouri, interior designer working across Morocco and Europe."
+  },
+  "home": {
+    "hero": {
+      "title": "I’m Laila Nouri",
+      "subtitle": "Interior Designer",
+      "positioning": "I craft soulful spaces blending Moroccan warmth with modern minimalism."
+    },
+    "selectedWorks": "Selected Works",
+    "approach": {
+      "title": "Approach",
+      "pillars": {
+        "craft": {
+          "title": "Craft",
+          "description": "Rooted in traditional artisanship to honor ancestral techniques."
+        },
+        "climate": {
+          "title": "Climate",
+          "description": "Natural materials and earth tones harmonise with the environment."
+        },
+        "culture": {
+          "title": "Culture",
+          "description": "Infusing narratives from Morocco and Europe into every project."
+        }
+      }
+    },
+    "callout": "Based in Madrid · working across Morocco & Europe",
+    "newsletter": {
+      "title": "Newsletter",
+      "placeholder": "Your email address",
+      "cta": "Subscribe"
+    }
+  },
+  "projects": {
+    "filter": {
+      "all": "All",
+      "residential": "Residential",
+      "hospitality": "Hospitality",
+      "retail": "Retail"
+    },
+    "sample": {
+      "title": "Riad Renewal",
+      "location": "Marrakech",
+      "year": "2024",
+      "role": "Lead Designer",
+      "scope": "Complete transformation of a historic riad into a boutique guesthouse.",
+      "constraints": "Preserving heritage and integrating sustainable materials.",
+      "outcome": "A serene sanctuary that marries ancestral zellige craftsmanship with modern comfort.",
+      "pullQuote": "Every tile and arch whispers of stories past and present.",
+      "spec": {
+        "dimensions": "350 m²",
+        "suppliers": "Local artisans, Zellige workshops",
+        "finishes": "Terracotta, brass, olive wood"
+      }
+    }
+  },
+  "about": {
+    "title": "About",
+    "shortBio": "I grew up between the ocean breeze of El Jadida and the bustling streets of Casablanca. From a young age, I found solace in arranging spaces, inspired by my grandmother’s traditional Moroccan home with its ornate arches and colourful tiles. After studying architecture in Madrid, I dedicated myself to interior design, creating spaces that are both rooted in craft and attuned to modern living. Based in Madrid, I work across Morocco and Europe, drawing on a rich heritage and cross‑cultural dialogue.",
+    "statement": "My practice sits at the intersection of craft, climate and culture. I collaborate closely with artisans to honour ancestral techniques, choose materials that respect the environment, and infuse narratives that resonate with clients’ identities. Each project is a dialogue between memory and modernity.",
+    "cv": {
+      "education": [
+        {
+          "date": "2019",
+          "title": "M.Arch, Universidad Politécnica de Madrid",
+          "description": "Master’s degree in Architecture with focus on sustainable design"
+        }
+      ],
+      "experience": [
+        {
+          "date": "2020",
+          "title": "Junior designer at Atelier López",
+          "description": "Collaborated on hospitality interiors in Andalusia"
+        },
+        {
+          "date": "2022",
+          "title": "Established independent practice in Madrid",
+          "description": "Working across Morocco and Europe"
+        }
+      ],
+      "talks": [
+        {
+          "date": "2024",
+          "title": "Speaker, Casa de Marruecos design symposium",
+          "description": "Presented on cultural continuity in modern interiors"
+        }
+      ],
+      "awards": [
+        {
+          "date": "2023",
+          "title": "Best Emerging Designer, Interiorismo Awards",
+          "description": "Recognised for innovative use of traditional materials"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "projectType": "Project type",
+      "budget": "Budget",
+      "city": "City",
+      "timeline": "Timeline",
+      "message": "Tell me more about your project",
+      "submit": "Send"
+    }
+  }
+}
